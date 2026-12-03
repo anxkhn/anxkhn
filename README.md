@@ -24,7 +24,7 @@
 - 👨🏻‍💻 alias: @anxkhn
 - 💼 **software engineer @ microsoft | ex- hackerrank (yc s11) | fampay (yc s19) | general mills**
 - ☀️ **gsoc '25 @ google deepmind | gsoc '26 mentor @ circuitverse**
-- 💻 currently tinkering with voice and llms
+- 💻 currently tinkering with voice and llms, experiments at [labs.anaskhan.me](https://labs.anaskhan.me)
 - 🔎 primarily into backend engineering and gen ai
 - 📧 reach out: `anxkhn (at) duck (dot) com` → [click to email](mailto:anxkhn@duck.com)
 - 🎉 socials: @anxkhn everywhere → [twitter](https://twitter.com/anxkhn) / [linkedin](https://linkedin.com/in/anxkhn)
@@ -40,7 +40,7 @@
 - 📜 published LLM research @ CML 2025 [Springer LNNS](https://link.springer.com/chapter/10.1007/978-981-95-2872-1_46)
 - 🏅 recipient of Principal's Excellence Award @ TSEC
 
-🗂️ check out my [portfolio](https://anaskhan.me) and [resume](https://anaskhan.me/cv) 👀
+🗂️ check out my [portfolio](https://anaskhan.me), [labs](https://labs.anaskhan.me), and [resume](https://anaskhan.me/cv) 👀
 <br> 
 🟢 **open to working on exciting projects in applied ai, backend & software engineering** · <a href="https://anaskhan.me/cal">let's talk →</a>
 
