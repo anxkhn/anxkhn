@@ -19,7 +19,7 @@
 
 ## hey there! 👋  i'm **anas khan.**
 
-![github-banner](https://github.com/user-attachments/assets/a1f509e3-beae-458a-b13d-b65aedb615e3)
+![github-banner](banner.png)
 
 - 👨🏻‍💻 alias: @anxkhn
 - 💼 **software engineer @ microsoft | ex- hackerrank (yc s11) | fampay (yc s19) | general mills**
