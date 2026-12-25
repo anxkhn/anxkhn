@@ -52,56 +52,56 @@
   <tr>
     <td><b>Programming:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=py,go,c,cpp,ruby,rust,java" alt="python, go, c, c++, ruby, rust, java" height="40"/>
+      <img src="icons/programming.svg" alt="python, go, c, c++, ruby, rust, java" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>Frontend:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,next" alt="html, css, javascript, typescript, react, next.js" height="40"/>
+      <img src="icons/frontend.svg" alt="html, css, javascript, typescript, react, next.js" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>UI Libraries:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=bootstrap,tailwind,picocss,materialui,shadcn" alt="bootstrap, tailwind css, pico css, material ui, shadcn ui" height="40"/>
+      <img src="icons/ui-libraries.svg" alt="bootstrap, tailwind css, pico css, material ui, shadcn ui" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>Backend:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,flask,django,nodejs,expressjs,nestjs,rails" alt="fastapi, flask, django, node.js, express.js, nestjs, rails" height="40"/>
+      <img src="icons/backend.svg" alt="fastapi, flask, django, node.js, express.js, nestjs, rails" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>Database:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb,mysql,postgresql,sqlite,redis,supabase,pocketbase" alt="mongodb, mysql, postgresql, sqlite, redis, supabase, pocketbase" height="40"/>
+      <img src="icons/database.svg" alt="mongodb, mysql, postgresql, sqlite, redis, supabase, pocketbase" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>AI / ML:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,huggingface,streamlit,gradio,pydantic" alt="pytorch, hugging face, streamlit, gradio, pydantic" height="40"/>
+      <img src="icons/ai-ml.svg" alt="pytorch, hugging face, streamlit, gradio, pydantic" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>LLM & Vector Infra:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=ollama,llamaindex,langchain,pinecone,qdrant,n8n,mcp" alt="ollama, llamaindex, langchain, pinecone, qdrant, n8n, model context protocol" height="40"/>
+      <img src="icons/llm-vector.svg" alt="ollama, llamaindex, langchain, pinecone, qdrant, n8n, model context protocol" height="40"/>
     </td>
   </tr>
 
   <tr>
     <td><b>Tools:</b></td>
     <td>
-      <img src="https://go-skill-icons.vercel.app/api/icons?i=git,bash,linux,postman,docker,playwright,selenium" alt="git, bash, linux, postman, docker, playwright, selenium" height="40"/>
+      <img src="icons/tools.svg" alt="git, bash, linux, postman, docker, playwright, selenium" height="40"/>
     </td>
   </tr>
 </table>
