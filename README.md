@@ -48,6 +48,7 @@
 
 ## here's my tech stack ⚙️
 
+<!-- Self-hosted SVG strips from https://github.com/LelouchFR/skill-icons/tree/main/assets (see icons/README.md to update) -->
 <table>
   <tr>
     <td><b>Programming:</b></td>
