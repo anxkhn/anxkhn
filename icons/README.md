@@ -4,14 +4,10 @@ These SVG strips are generated from the source SVGs in [LelouchFR/skill-icons](h
 
 ## Rows
 
-- `programming.svg`: `python-auto`, `golang`, `c`, `cpp`, `ruby`, `rust-auto`, `java-auto`
-- `frontend.svg`: `html`, `css`, `javascript`, `typescript`, `react-auto`, `nextjs-auto`
-- `ui-libraries.svg`: `bootstrap`, `tailwindcss-auto`, `picocss-auto`, `materialui-auto`, `shadcn-auto`
-- `backend.svg`: `fastapi`, `flask`, `django`, `nodejs-auto`, `expressjs-auto`, `nestjs-auto`, `rails`
-- `database.svg`: `mongodb`, `mysql-auto`, `postgresql-auto`, `sqlite`, `redis-auto`, `supabase-auto`, `pocketbase-auto`
-- `ai-ml.svg`: `pytorch-auto`, `huggingface-auto`, `streamlit-auto`, `gradio-auto`, `pydantic-auto`
-- `llm-vector.svg`: `ollama-auto`, `llamaindex-auto`, `langchain-auto`, `pinecone-auto`, `qdrant-auto`, `n8n-auto`, `mcp-auto`
-- `tools.svg`: `git-auto`, `bash-auto`, `linux-auto`, `postman`, `docker-auto`, `playwright-auto`, `selenium`
+- `languages.svg`: `python-auto`, `rust-auto`, `golang`, `typescript`, `swift`, `kotlin-auto`, `cpp`
+- `ai-agents.svg`: `pytorch-auto`, `huggingface-auto`, `ollama-auto`, `mcp-auto`, `langchain-auto`, `qdrant-auto`, `pydantic-auto`
+- `backend-edge.svg`: `fastapi`, `rails`, `nextjs-auto`, `react-auto`, `cloudflare-auto`, `postgresql-auto`, `redis-auto`, `sqlite`
+- `systems-infra.svg`: `docker-auto`, `linux-auto`, `git-auto`, `bash-auto`, `playwright-auto`, `aws-auto`, `gcp-auto`
 
 ## Adding or updating icons
 
