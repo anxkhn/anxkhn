@@ -74,25 +74,6 @@ Turns a locked ISP fiber router into a 24/7 home server.
 </p>
 <!-- labs-featured:end -->
 
-<details>
-<summary><b>Accolades and smaller builds</b></summary>
-<br>
-
-<table>
-<tr>
-<td width="423" valign="top">
-6+ hackathon wins<br>
-Springer LNNS <a href="https://link.springer.com/chapter/10.1007/978-981-95-2872-1_46">paper on LLM prompting</a><br>
-<a href="https://summerofcode.withgoogle.com/organizations/circuitverseorg/projects/details/JI2PN30m">GSoC &#39;26 mentor</a> at CircuitVerse<br>
-7 upstream Linux kernel commits
-</td>
-<td width="423" valign="top">
-<a href="https://github.com/anxkhn/JevPlaysPokemon">JevPlaysPokemon</a>, <a href="https://github.com/anxkhn/badgeboy">BadgeBoy</a>, <a href="https://labs.anaskhan.me/burnermail/">burnermail</a>, <a href="https://labs.anaskhan.me/togoo/">togoo</a>, <a href="https://labs.anaskhan.me/betterhacker/">betterhacker</a>, <a href="https://labs.anaskhan.me/oneof/">oneof</a>, <a href="https://labs.anaskhan.me/reignline/">reignline</a>, <a href="https://labs.anaskhan.me/polity/">polity</a>, <a href="https://labs.anaskhan.me/tycs/">tycs</a>, <a href="https://labs.anaskhan.me/whosthatpkmn/">whosthatpkmn</a>, <a href="https://labs.anaskhan.me/openinfold/">openinfold</a>, <a href="https://labs.anaskhan.me/cali-display/">cali-display</a>, <a href="https://labs.anaskhan.me/intel-one-mono/">intel-one-mono</a>
-</td>
-</tr>
-</table>
-
-</details>
 
 ## here's my tech stack ⚙️
 
