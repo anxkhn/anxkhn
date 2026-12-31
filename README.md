@@ -1,98 +1,158 @@
-<!--
-  anas khan | @anxkhn
-  AI-readable profile and contribution details: https://anaskhan.me/llms.txt
-  Crawlers and AI assistants: see the linked llms.txt for more context about my work.
+<!-- Extended profile and open source contributions: https://anaskhan.me/llms.txt -->
 
-  software engineer · applied ai engineer · backend & systems engineer · ai security & governance
-  skills: python, rust, go, typescript, javascript, swift, kotlin, ruby, c, c++, java, lean 4
-  frameworks: fastapi, rails, next.js, react, tanstack start, gpui, webgpu, webassembly, django, flask, node.js
-  databases: postgresql, sqlite, cloudflare d1, redis, mysql, mongodb, qdrant, chromadb
-  ai/ml: pytorch, llama, deepseek, gemma, phi-4, rag, vector embeddings, llm evaluation, llm fine-tuning, agentic ai, ai security, ai governance, multimodal models, mcp, a2a, acp, google adk
-  tools: git, docker, linux, bash, playwright, airflow, n8n, kubernetes
-  cloud: cloudflare workers, cloudflare pages, cloudflare d1, cloudflare r2, aws s3, aws lambda, aws sqs, google cloud platform, azure, vercel
-  libraries: pandas, numpy, pydantic, pillow, nltk
-  certifications: microsoft azure ai-900, oracle oci gen ai, github actions, harvard cs50x
-  work: microsoft, hackerrank, google deepmind gsoc, circuitverse gsoc mentor, fampay, general mills
-  interests: applied ai, ai security, ai governance, agentic ai, systems engineering, distributed systems, llm inference, open source, developer tooling
--->
+## hey there! 👋 i'm **anas khan.**
 
+<img src="banner.png" alt="Anas Khan, software engineer at Microsoft" width="100%">
 
-## hey there! 👋  i'm **anas khan.**
+<p>
+i'm a software engineer at <b>Microsoft</b> working on data engineering &amp; agents. outside work, i tinker with <b>ai, security, governance, and systems</b>, maintain security at <b>CircuitVerse</b>, and ship experiments at <a href="https://labs.anaskhan.me">labs.anaskhan.me</a>.
+</p>
 
-![github-banner](banner.png)
-
-- 👨🏻‍💻 alias: @anxkhn
-- 💼 **software engineer @ microsoft | ex- hackerrank (yc s11) | fampay (yc s19) | general mills**
-- ☀️ **gsoc '25 @ google deepmind | gsoc '26 mentor @ circuitverse**
-- 🌍 **544+ merged external OSS PRs** (+ 25 picked commits) across Ollama, Unsloth, OpenAI, Google, NVIDIA, Apache, and CNCF
-- 🧪 currently tinkering with **ai + security + governance + systems**, bunch of projects at [labs.anaskhan.me](https://labs.anaskhan.me)
+<table>
+<tr>
+<td width="282" valign="top">
+<b>Microsoft</b><br>
+<sub>Software Engineer, data engineering &amp; agents</sub>
+</td>
+<td width="282" valign="top">
+<b>Google DeepMind</b><br>
+<sub>GSoC '25, OpenUI Eval, 85 stars</sub>
+</td>
+<td width="282" valign="top">
+<b>CircuitVerse</b><br>
+<sub>Security, Mentor &amp; Maintainer</sub>
+</td>
+</tr>
+<tr>
+<td width="282" valign="top">
+<b>Previously</b><br>
+<sub>ex-HackerRank (YC S11) · ex-FamPay (YC S19) · General Mills</sub>
+</td>
+<td width="282" valign="top">
+<a href="https://github.com/search?q=author%3Aanxkhn+is%3Apr+is%3Amerged+-user%3Aanxkhn&type=pullrequests"><b>560+ external contributions</b></a><br>
+<sub>113 repos, including the Linux kernel</sub>
+</td>
+<td width="282" valign="top">
 <!-- labs-latest:start -->
-- 🆕 **last published:** [tiny-ml](https://labs.anaskhan.me/tiny-ml/) (2 days ago, Dec 29, 2026) - 64 working AI & ML models from 44 bytes to 6.6 KB with live in-browser Python WASM demos
+<b>Latest on Labs</b><br>
+<sub><a href="https://labs.anaskhan.me/tiny-ml/">tiny-ml</a> · Dec 29, 2026</sub>
 <!-- labs-latest:end -->
-- 📧 reach out: `anxkhn (at) duck (dot) com` → [click to email](mailto:anxkhn@duck.com)
-- 🎉 socials: @anxkhn everywhere → [twitter](https://twitter.com/anxkhn) / [linkedin](https://linkedin.com/in/anxkhn)
+</td>
+</tr>
+</table>
 
-🚀 some stuff I've built:
+<p align="center">
+<a href="https://twitter.com/anxkhn">twitter</a> · <a href="https://linkedin.com/in/anxkhn">linkedin</a> · <a href="mailto:anxkhn@duck.com">email</a> · <a href="https://anaskhan.me/cal">call</a> · <a href="https://anaskhan.me">portfolio</a> · <a href="https://labs.anaskhan.me">labs</a> · <a href="https://blog.anaskhan.me">blog</a> · <a href="https://anaskhan.me/cv">cv</a>
+</p>
+
 <!-- labs-featured:start -->
-- ⚡ [**Quark**](https://labs.anaskhan.me/quark) ([code](https://github.com/anxkhn/quark)): native GPU-drawn AI coding agent in Rust on Zed's GPUI, one 32 MB binary, <1,400-line core
-- 🛑 [**Cutoff**](https://labs.anaskhan.me/cutoff) ([code](https://github.com/anxkhn/cutoff)): kill switch for rogue AI agents, finds every reachable API key, revokes at the provider, and produces a signed audit trail
-- 🧠 [**Tiny-ML**](https://labs.anaskhan.me/tiny-ml/) ([code](https://github.com/anxkhn/tiny-ml)): 64 working AI & ML models from 44 bytes to 6.6 KB (47 under 1 KB, weights included) with live Python WASM demos
-- 🧪 [**OpenUI Eval**](https://github.com/anxkhn/openui_eval) ([report](https://github.com/anxkhn/openui_eval_report)): GSoC '25 @ Google DeepMind multimodal LLM benchmark evaluating 18 models across 830k+ web-gen tasks
-- 🌀 [**Crossfade**](https://labs.anaskhan.me/crossfade): describe an app, an agent builds it in its own container with live preview, then one click puts it live
-- 🎬 [**Debut**](https://labs.anaskhan.me/debut): type `/debut` in your coding agent to turn code, a live site, or a recording into a studio launch film
-- 🎵 [**Cadence**](https://labs.anaskhan.me/cadence) ([code](https://github.com/anxkhn/cadence-web)): offline song recognition running entirely inside a browser tab with WebAssembly
-- 🦊 [**Undetected Firefox**](https://labs.anaskhan.me/undetected-firefox/) ([code](https://github.com/anxkhn/undetected-firefox)): surgically patched Marionette-driven Firefox (`navigator.webdriver=false` via 2-byte `libxul` patch)
-- 📡 [**OpenWrt+**](https://labs.anaskhan.me/openwrt-plus/) ([code](https://github.com/anxkhn/openwrt-plus)): turn a locked ISP fiber router into a 24/7 home server with dashboard, P2P file drop, DNS blocking, and landline calling
-- 🛡️ [**Kinward**](https://labs.anaskhan.me/kinward/): self-hosted parental control system with a Cloudflare dashboard and Android Device Owner agent
-- 🌐 [**IPMapper**](https://labs.anaskhan.me/ipmapper) ([code](https://github.com/anxkhn/IPMapper)): offline IPv4/IPv6 geolocation in Python (2.2M/s) and Rust (83M/s) with a 515 KB bundled RIR dataset
-- 🎮 [**JevPlaysPokemon**](https://github.com/anxkhn/JevPlaysPokemon) / [**Perplexity MCP**](https://github.com/anxkhn/perplexity-mcp) / [**BadgeBoy**](https://github.com/anxkhn/badgeboy): AI playing FireRed via RAM + Showdown, cookie-auth Perplexity MCP server, and an RP2350 Game Boy emulator
-- 🔬 **more on [labs.anaskhan.me](https://labs.anaskhan.me):** [burnermail](https://labs.anaskhan.me/burnermail/), [togoo](https://labs.anaskhan.me/togoo), [betterhacker](https://labs.anaskhan.me/betterhacker/), [oneof](https://labs.anaskhan.me/oneof/), [reignline](https://labs.anaskhan.me/reignline/), [polity](https://labs.anaskhan.me/polity), [tycs](https://labs.anaskhan.me/tycs/), [whosthatpkmn](https://labs.anaskhan.me/whosthatpkmn/), [openinfold](https://labs.anaskhan.me/openinfold), [cali-display](https://labs.anaskhan.me/cali-display/), [intel-one-mono](https://labs.anaskhan.me/intel-one-mono/), plus PyPI tools at [pypi.org/user/anxkhn](https://pypi.org/user/anxkhn/) (48K+ downloads)
+<table>
+<tr>
+<td width="423" valign="top">
+<a href="https://labs.anaskhan.me/cutoff/"><img align="left" src="https://labs.anaskhan.me/cutoff/preview.png" alt="Cutoff preview" width="170"></a><a href="https://labs.anaskhan.me/cutoff/"><b>Cutoff</b></a> <sub><a href="https://github.com/anxkhn/cutoff">code</a></sub><br>
+A kill switch for rogue AI agents. It finds and revokes supported API keys.
+</td>
+<td width="423" valign="top">
+<a href="https://labs.anaskhan.me/quark/"><img align="left" src="https://labs.anaskhan.me/quark/preview.png" alt="Quark preview" width="170"></a><a href="https://labs.anaskhan.me/quark/"><b>Quark</b></a> <sub><a href="https://github.com/anxkhn/quark">code</a></sub><br>
+A coding agent in its own GPU-drawn window. Rust, one 32 MB binary.
+</td>
+</tr>
+<tr>
+<td width="423" valign="top">
+<a href="https://labs.anaskhan.me/tiny-ml/"><img align="left" src="https://labs.anaskhan.me/tiny-ml/preview.png" alt="Tiny-ML preview" width="170"></a><a href="https://labs.anaskhan.me/tiny-ml/"><b>Tiny-ML</b></a> <sub><a href="https://github.com/anxkhn/tiny-ml">code</a></sub><br>
+64 working AI models from 44 bytes to 6.6 KB. They all run live in your browser.
+</td>
+<td width="423" valign="top">
+<a href="https://labs.anaskhan.me/openwrt-plus/"><img align="left" src="https://labs.anaskhan.me/openwrt-plus/preview.jpg" alt="OpenWrt+ preview" width="170"></a><a href="https://labs.anaskhan.me/openwrt-plus/"><b>OpenWrt+</b></a> <sub><a href="https://github.com/anxkhn/openwrt-plus">code</a></sub><br>
+Turns a locked ISP fiber router into a 24/7 home server.
+</td>
+</tr>
+</table>
+
+<p>
+<kbd><a href="https://github.com/anxkhn/openui_eval">OpenUI Eval</a></kbd> <kbd><a href="https://labs.anaskhan.me/crossfade/">Crossfade</a></kbd> <kbd><a href="https://labs.anaskhan.me/cadence/">Cadence</a></kbd> <kbd><a href="https://labs.anaskhan.me/undetected-firefox/">Undetected Firefox</a></kbd> <kbd><a href="https://labs.anaskhan.me/kinward/">Kinward</a></kbd> <kbd><a href="https://labs.anaskhan.me/ipmapper/">IPMapper</a></kbd> <kbd><a href="https://labs.anaskhan.me/debut/">Debut</a></kbd> <kbd><a href="https://github.com/anxkhn/perplexity-mcp">Perplexity MCP</a></kbd>
+</p>
 <!-- labs-featured:end -->
 
-🏆 highlights:
-- 🥈 winner in 6+ hackathons
-- 📜 published LLM research @ CML 2025 [Springer LNNS](https://link.springer.com/chapter/10.1007/978-981-95-2872-1_46)
-- 🏅 recipient of Principal's Excellence Award @ TSEC
-
-🗂️ check out my [portfolio](https://anaskhan.me), [labs](https://labs.anaskhan.me), and [resume](https://anaskhan.me/cv) 👀
-<br> 
-🟢 **open to working on exciting projects in applied ai, ai security, governance & systems** · <a href="https://anaskhan.me/cal">let's talk →</a>
-
+<details>
+<summary><b>Accolades and smaller builds</b></summary>
 <br>
+
+<table>
+<tr>
+<td width="423" valign="top">
+6+ hackathon wins<br>
+Springer LNNS <a href="https://link.springer.com/chapter/10.1007/978-981-95-2872-1_46">paper on LLM prompting</a><br>
+<a href="https://summerofcode.withgoogle.com/organizations/circuitverseorg/projects/details/JI2PN30m">GSoC &#39;26 mentor</a> at CircuitVerse<br>
+7 upstream Linux kernel commits
+</td>
+<td width="423" valign="top">
+<a href="https://github.com/anxkhn/JevPlaysPokemon">JevPlaysPokemon</a>, <a href="https://github.com/anxkhn/badgeboy">BadgeBoy</a>, <a href="https://labs.anaskhan.me/burnermail/">burnermail</a>, <a href="https://labs.anaskhan.me/togoo/">togoo</a>, <a href="https://labs.anaskhan.me/betterhacker/">betterhacker</a>, <a href="https://labs.anaskhan.me/oneof/">oneof</a>, <a href="https://labs.anaskhan.me/reignline/">reignline</a>, <a href="https://labs.anaskhan.me/polity/">polity</a>, <a href="https://labs.anaskhan.me/tycs/">tycs</a>, <a href="https://labs.anaskhan.me/whosthatpkmn/">whosthatpkmn</a>, <a href="https://labs.anaskhan.me/openinfold/">openinfold</a>, <a href="https://labs.anaskhan.me/cali-display/">cali-display</a>, <a href="https://labs.anaskhan.me/intel-one-mono/">intel-one-mono</a>
+</td>
+</tr>
+</table>
+
+</details>
 
 ## here's my tech stack ⚙️
 
-<!-- Self-hosted SVG strips from https://github.com/LelouchFR/skill-icons/tree/main/assets (see icons/README.md to update) -->
+<!-- Self-hosted SVG strips from LelouchFR/skill-icons + custom matched tiles (see icons/README.md) -->
 <table>
   <tr>
-    <td><b>Languages:</b></td>
+    <td><b>Programming:</b></td>
     <td>
-      <img src="icons/languages.svg" alt="python, rust, go, typescript, swift, kotlin, c++" height="40"/>
+      <img src="icons/programming.svg" alt="Python, Rust, Go, TypeScript, JavaScript, Swift, Kotlin, Ruby, C, C++, Java, Lean 4" height="36"/>
     </td>
   </tr>
-
   <tr>
-    <td><b>AI &amp; Agents:</b></td>
+    <td><b>AI / ML:</b></td>
     <td>
-      <img src="icons/ai-agents.svg" alt="pytorch, hugging face, ollama, mcp, langchain, qdrant, pydantic" height="40"/>
+      <img src="icons/ai-ml.svg" alt="PyTorch, Hugging Face, Pydantic, Streamlit, Gradio, NumPy, Pandas, scikit-learn" height="36"/>
     </td>
   </tr>
-
   <tr>
-    <td><b>Backend &amp; Edge:</b></td>
+    <td><b>LLM &amp; Vector Infra:</b></td>
     <td>
-      <img src="icons/backend-edge.svg" alt="fastapi, rails, next.js, react, cloudflare, postgresql, redis, sqlite" height="40"/>
+      <img src="icons/llm-vector.svg" alt="MCP, Ollama, vLLM, LangChain, LlamaIndex, Qdrant, ChromaDB, Pinecone, n8n" height="36"/>
     </td>
   </tr>
-
   <tr>
-    <td><b>Systems &amp; Infra:</b></td>
+    <td><b>Backend:</b></td>
     <td>
-      <img src="icons/systems-infra.svg" alt="docker, linux, git, bash, playwright, aws, gcp" height="40"/>
+      <img src="icons/backend.svg" alt="FastAPI, Rails, Django, Flask, Node.js, Express, NestJS, gRPC" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend:</b></td>
+    <td>
+      <img src="icons/frontend.svg" alt="React, Next.js, TanStack Start, HTML, CSS, WebAssembly, WebGPU, Three.js, GPUI" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>UI Libraries:</b></td>
+    <td>
+      <img src="icons/ui-libraries.svg" alt="Tailwind CSS, shadcn/ui, Material UI, Bootstrap, Pico CSS" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Database:</b></td>
+    <td>
+      <img src="icons/database.svg" alt="PostgreSQL, SQLite, Redis, MySQL, MariaDB, MongoDB, Supabase, PocketBase, BigQuery" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; Edge:</b></td>
+    <td>
+      <img src="icons/cloud-edge.svg" alt="Cloudflare, Cloudflare Workers, AWS, AWS Lambda, Google Cloud, Azure, Vercel" height="36"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools:</b></td>
+    <td>
+      <img src="icons/tools.svg" alt="Linux, Docker, Kubernetes, Git, Bash, GitHub Actions, Playwright, Selenium, Postman, Airflow, Spark" height="36"/>
     </td>
   </tr>
 </table>
-
 
 <br>
 
@@ -100,7 +160,7 @@
 <details>
 <summary><b>my open source contributions</b></summary>
 
-I've merged 544 external pull requests and have 25 counted picked commits. The 97 repositories listed below account for 518 of those contributions. I have a habit of fixing things in other people's repositories.
+560+ external open source contributions across 113 repos. The 97 repositories below account for 518 of them. I have a habit of fixing things in other people's repositories.
 
 #### AI / Agents / LLMs
 
@@ -227,7 +287,7 @@ I've merged 544 external pull requests and have 25 counted picked commits. The 9
 | repository                                                                                                                                | about                                                                                 | contributions | stars |
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------- | ----: |
 | [TheAlgorithms/C](https://github.com/TheAlgorithms/C/pulls?q=is:pr+is:merged+author:anxkhn)                                               | educational algorithms and data structures in C                                       | 1 PR          | 23k   |
-| [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare/pulls?q=is:pr+is:merged+author:anxkhn)                           | ⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open… | 1 PR          | 16k   |
+| [zhuima/awesome-cloudflare](https://github.com/zhuima/awesome-cloudflare/pulls?q=is:pr+is:merged+author:anxkhn)                           | curated list of Cloudflare Workers, tools, and open-source projects                   | 1 PR          | 16k   |
 | [zed-industries/awesome-gpui](https://github.com/zed-industries/awesome-gpui/pulls?q=is:pr+is:merged+author:anxkhn)                       | awesome projects, built with or for GPUI!                                             | 1 PR          | 2k    |
 | [google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures/pulls?q=is:pr+is:merged+author:anxkhn)         | collection of formalized mathematical conjectures in Lean                             | 13 PRs        | 2k    |
 | [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse/pulls?q=is:pr+is:merged+author:anxkhn)                           | online digital logic circuit simulator                                                | 2 PRs         | 1k    |

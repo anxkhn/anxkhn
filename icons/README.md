@@ -1,16 +1,28 @@
 # Tech stack icons
 
-These SVG strips are generated from the source SVGs in [LelouchFR/skill-icons](https://github.com/LelouchFR/skill-icons/tree/main/assets) (a fork of [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons/tree/main/icons)) and committed here so the profile README does not break when hosted icon APIs go down.
+These SVG strips are committed here so the profile README does not break when a hosted icon API goes down. Most tiles come from [LelouchFR/skill-icons](https://github.com/LelouchFR/skill-icons/tree/main/assets).
 
-## Rows
+| strip | icons, in order |
+| :-- | :-- |
+| `programming.svg` | python, rust, golang, typescript, javascript, swift, kotlin, ruby, c, cpp, java, lean4 |
+| `ai-ml.svg` | pytorch, huggingface, pydantic, streamlit, gradio, numpy, pandas, scikitlearn |
+| `llm-vector.svg` | mcp, ollama, vllm, langchain, llamaindex, qdrant, chromadb, pinecone, n8n |
+| `backend.svg` | fastapi, rails, django, flask, nodejs, expressjs, nestjs, grpc |
+| `frontend.svg` | react, nextjs, tanstack, html, css, webassembly, webgpu, threejs, zed |
+| `ui-libraries.svg` | tailwindcss, shadcn, materialui, bootstrap, picocss |
+| `database.svg` | postgresql, sqlite, redis, mysql, mariadb, mongodb, supabase, pocketbase, bigquery |
+| `cloud-edge.svg` | cloudflare, workers, aws, lambda, gcp, azure, vercel |
+| `tools.svg` | linux, docker, kubernetes, git, bash, githubactions, playwright, selenium, postman, airflow, spark |
 
-- `languages.svg`: `python-auto`, `rust-auto`, `golang`, `typescript`, `swift`, `kotlin-auto`, `cpp`
-- `ai-agents.svg`: `pytorch-auto`, `huggingface-auto`, `ollama-auto`, `mcp-auto`, `langchain-auto`, `qdrant-auto`, `pydantic-auto`
-- `backend-edge.svg`: `fastapi`, `rails`, `nextjs-auto`, `react-auto`, `cloudflare-auto`, `postgresql-auto`, `redis-auto`, `sqlite`
-- `systems-infra.svg`: `docker-auto`, `linux-auto`, `git-auto`, `bash-auto`, `playwright-auto`, `aws-auto`, `gcp-auto`
+`zed` is the skill-icons Zed tile. It stands for GPUI, Zed's UI framework.
 
-## Adding or updating icons
+skill-icons has no tile for four tools. These use the project's own mark on the same tile (`256x256`, `rx="60"`, `#242938` dark, `#F4F2ED` light):
 
-1. Browse available SVGs in [LelouchFR/skill-icons/assets](https://github.com/LelouchFR/skill-icons/tree/main/assets) (prefer `*-auto.svg` when available so light and dark themes switch automatically).
-2. Each icon is `256x256` placed on a `300`-unit horizontal grid (`translate(index * 300, 0)`), with outer `viewBox="0 0 (n*300 - 44) 256"` and `width="(n*300 - 44) * 48/256"`, `height="48"`.
-3. Namespace any internal `defs`/`gradient`/`clipPath` IDs per icon so gradients do not collide across icons in the same strip.
+| tile | source of the mark |
+| :-- | :-- |
+| `lean4` | [leanprover/vscode-lean4](https://github.com/leanprover/vscode-lean4/tree/master/vscode-lean4/media), redrawn as strokes |
+| `vllm` | [Simple Icons](https://simpleicons.org/?q=vllm), with the two vLLM brand colors |
+| `chromadb` | [chroma-core/chroma](https://github.com/chroma-core/chroma/blob/main/docs/mintlify/images/favicon.svg) |
+| `webgpu` | [gpuweb/gpuweb](https://github.com/gpuweb/gpuweb/tree/main/logo), one shade lighter on the dark tile for contrast |
+
+Each icon sits on a `300`-unit horizontal grid. Use the `*-auto.svg` source when it exists so the strip follows the light or dark theme. Prefix every internal `id` per icon so gradients do not collide.
