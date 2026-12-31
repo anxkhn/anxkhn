@@ -50,7 +50,7 @@ i'm a software engineer at <b>Microsoft</b> working on data engineering &amp; ag
 <tr>
 <td width="423" valign="top">
 <a href="https://labs.anaskhan.me/cutoff/"><img align="left" src="https://labs.anaskhan.me/cutoff/preview.png" alt="Cutoff preview" width="170"></a><a href="https://labs.anaskhan.me/cutoff/"><b>Cutoff</b></a> <sub><a href="https://github.com/anxkhn/cutoff">code</a></sub><br>
-A kill switch for rogue AI agents. It finds and revokes supported API keys.
+Kill switch for rogue AI agents. Finds and revokes supported API keys.
 </td>
 <td width="423" valign="top">
 <a href="https://labs.anaskhan.me/quark/"><img align="left" src="https://labs.anaskhan.me/quark/preview.png" alt="Quark preview" width="170"></a><a href="https://labs.anaskhan.me/quark/"><b>Quark</b></a> <sub><a href="https://github.com/anxkhn/quark">code</a></sub><br>
@@ -60,7 +60,7 @@ A coding agent in its own GPU-drawn window. Rust, one 32 MB binary.
 <tr>
 <td width="423" valign="top">
 <a href="https://labs.anaskhan.me/tiny-ml/"><img align="left" src="https://labs.anaskhan.me/tiny-ml/preview.png" alt="Tiny-ML preview" width="170"></a><a href="https://labs.anaskhan.me/tiny-ml/"><b>Tiny-ML</b></a> <sub><a href="https://github.com/anxkhn/tiny-ml">code</a></sub><br>
-64 working AI models from 44 bytes to 6.6 KB. They all run live in your browser.
+64 working AI models (44 B to 6.6 KB), all running live in your browser.
 </td>
 <td width="423" valign="top">
 <a href="https://labs.anaskhan.me/openwrt-plus/"><img align="left" src="https://labs.anaskhan.me/openwrt-plus/preview.jpg" alt="OpenWrt+ preview" width="170"></a><a href="https://labs.anaskhan.me/openwrt-plus/"><b>OpenWrt+</b></a> <sub><a href="https://github.com/anxkhn/openwrt-plus">code</a></sub><br>
